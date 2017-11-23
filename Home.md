@@ -1,12 +1,11 @@
-Welcome to the lbi-tile wiki!
- 
-TileLayer URL List 
+
+TileLayer List 
 
 <table>
 <tr>
 	<td>ID</td>    
 	<td>名称</td> 
-    <td>URL</td>
+    <td>URL模板</td>
     <td>备注</td> 
 </tr>
 <tr>
