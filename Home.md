@@ -22,7 +22,7 @@ TileLayer List
 	<td>世界</td> 
     <td>http://54.223.166.139:8080/tile/world/{z}/{x}/{y}</td>
 <td>XYZ</td><td>png</td>
-    <td> </td> 
+    <td> osgearth需要 invert_y=true</td> 
 </tr>
 <tr>
 	<td>3</td>    
