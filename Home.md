@@ -14,7 +14,7 @@
 </tr>
 <tr>
 	<td>1</td>    
-	<td>古交</td> 
+	<td>古交高分影像</td> 
 	<td>XYZ</td>
 	<td>png</td>
 	<td>http://54.223.166.139:8080/tile/gujiao/{z}/{x}/{y}</td>
@@ -22,28 +22,28 @@
 </tr>
 <tr>
 	<td>2</td>    
-	<td>世界</td> 
+	<td>世界卫星图</td> 
 	<td>XYZ</td><td>png</td>
 	<td>http://54.223.166.139:8080/tile/world/{z}/{x}/{y}</td>
     <td> osgearth需要 invert_y=true</td> 
 </tr>
 <tr>
 	<td rowspan="5">3</td>    
-	<td>城市</td> 
+	<td>中国城市</td> 
 	<td>XYZ</td>
 	<td>geojson</td>
 	<td>http://54.223.166.139:8080/tile/city/{z}/{x}/{y}</td>
     <td> </td> 
 </tr>
 <tr>   
-	<td>城市</td> 
+	<td>中国城市</td> 
 	<td>WMS</td>
 	<td>png</td>
 	<td>http://54.223.166.139:8888/geoserver/ows?service=wms</td>
     <td> </td> 
 </tr>
 <tr>   
-	<td>城市</td> 
+	<td>中国城市</td> 
 	<td>WMTS</td>
 	<td>png<br/>
 	geojson<br/>
@@ -53,7 +53,7 @@
     <td> </td> 
 </tr>
 <tr>   
-	<td>城市</td> 
+	<td>中国城市</td> 
 	<td>TMS</td>
 	<td>png/geojson</td>
 	<td>http://54.223.166.139:8888/geoserver/gwc/service/tms/1.0.0/
@@ -112,4 +112,3 @@ http://54.223.166.139:8888/geoserver/gwc/service/tms/1.0.0/lbi:s_ods_city_simpli
 地图服务引擎lbi-tile,部署路径/home/ec2-user/tomcat1,端口8080		
 	
 地图渲染引擎Geoserver,部署路径/home/ec2-user/tomcat2,端口8888	
-
