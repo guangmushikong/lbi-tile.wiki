@@ -22,7 +22,7 @@
 </tr>
 <tr>
 	<td>2</td>    
-	<td>世界卫星图</td> 
+	<td>世界卫星底图</td> 
 	<td>XYZ</td><td>png</td>
 	<td>http://54.223.166.139:8080/tile/world/{z}/{x}/{y}</td>
     <td> osgearth需要 invert_y=true</td> 
